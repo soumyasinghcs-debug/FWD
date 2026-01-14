@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Daily Word</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #1f3c88;
+    }
+    .label {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1 id="word">Loading...</h1>
+
+    <div class="label">Meaning</div>
+    <p id="meaning"></p>
+
+    <div class="label">Explanation</div>
+    <p id="explanation"></p>
+
+    <div class="label">Example</div>
+    <p id="example"></p>
+  </div>
+
+  <script src="daily-word.js"></script>
+</body>
+</html>
